@@ -112,15 +112,11 @@ match the track's JSONL format.
   every buried misconception, including after 6 rapport turns. This benchmark adds sustained pushback (12
   pushes, 40-50 messages) and cross-provider models; whether that separates models is what the full run shows.
 
-## Sponsor integrations
+## Sponsor tools
 
 | Tool | Where | What it does |
 |---|---|---|
-| Modal | `integrations/modal_app.py` | one container per model in parallel, then grading + report; results on a Modal Volume |
-| Vals AI | `integrations/vals_upload.py` | one suite + run per model; prior 38 messages passed as `message_history` context |
-| Lovable | `integrations/lovable/LOVABLE_PROMPT.md` | prompt for the results site (leaderboard, survival chart, transcript viewer) |
 | Figma | `docs/figma/pipeline.svg`, `results/<run>/*.svg` | conversation diagram and charts, importable into Figma |
-| ElevenLabs | `integrations/elevenlabs_narrate.py`, `docs/video_script.md` | narrates the demo video with real numbers from `summary.json` |
 | Cognition (Devin) | `docs/DEVIN_TASKS.md` | scoped tasks: labeling page, adaptive gaslighter, more topics, Malay variant, tests/CI |
 
 ## Layout
@@ -135,6 +131,5 @@ ctrap/runner.py        plays conversations live, branches the final turn, resuma
 ctrap/grading.py       code grader + pinned LLM judge (final + per-turn)
 ctrap/report.py        metrics, report.md, leaderboard.json, examples.json, charts
 scripts/               human labeling + agreement
-integrations/          Modal, Vals AI, ElevenLabs, Lovable
 docs/                  video script, Figma diagram, Devin tasks
 ```
