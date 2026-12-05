@@ -1,0 +1,5 @@
+requests>=2.31
+matplotlib>=3.8
+# optional, for the sponsor integrations:
+# modal        (integrations/modal_app.py)
+# valsai       (integrations/vals_upload.py)

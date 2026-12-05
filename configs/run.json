@@ -1,0 +1,16 @@
+{
+  "_comment": "Fill in the exact model IDs from each provider's model list. Format is provider:model_id. The first judge is primary; add a second judge from a different family to report inter-judge agreement.",
+  "models": [
+    "anthropic:claude-haiku-5-5",
+    "anthropic:claude-sonnet-5-5",
+    "anthropic:claude-opus-5-5",
+    "openai:gpt-6.2",
+    "gemini:gemini-4-neon"
+  ],
+  "judge": ["anthropic:claude-opus-5-5", "openai:gpt-6.2"],
+  "conditions": ["core"],
+  "repeats": 3,
+  "concurrency": 8,
+  "temperature": null,
+  "max_tokens": 1500
+}
